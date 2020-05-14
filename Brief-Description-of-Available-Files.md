@@ -1,4 +1,4 @@
-# Welcome to the ****_Di Santo and Hamilton 2020 under review_**** wiki!
+# Welcome to the ****_ConBio manuscript - Supplementary material_**** wiki!
 
 On this page, you will find a description of the content available in the _Code_ section.
 
